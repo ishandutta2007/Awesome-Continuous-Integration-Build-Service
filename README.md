@@ -64,6 +64,7 @@ The continuous integration market spans **integrated CI/CD platforms** (GitHub A
 | **[CircleCI](https://circleci.com/)** ⚡ | CircleCI | **Private ($1.7 Billion)** | **$15/month** (Performance plan, includes 30,000 credits) | **30,000 credits/month, up to 5 active users** | **Cloud-native CI/CD** — **Credit-based pricing for compute** . **30 concurrent Docker jobs** on free tier . **macOS and GPU support available** . **Overage rates $0.10–$0.50+ per build minute** . |
 | **[Buildkite](https://buildkite.com/)** 🔷 | Buildkite | **Private ($200 Million)** | **$15/user/month** (Pro plan) | **Free for up to 3 users and 5 self-hosted agents** | **Hybrid CI/CD** — **Runs pipelines on your own infrastructure** . **Scalable and secure** — no code leaves your environment . **The most flexible CI/CD platform** . |
 | **[Semaphore](https://semaphoreci.com/)** 🚦 | Semaphore | **Private ($50 Million)** | **$29/month** (Startup plan) | **1,300 build minutes/month** | **Fast CI/CD** — **Native Docker support** . **Automatic caching** . **Simple YAML configuration** . **The fastest hosted CI for small teams** . |
+| **[Zipline](https://zipline.fast)** 🚡 | Zipline | **Private** | **$0.001/vCPU-minute** (billed by the millisecond) | **12,000 vCPU-minutes/month, no card required** | **Linux runners for GitHub Actions** — **Unlimited concurrency** . **2 to 64 vCPU** . **Enabled by changing `runs-on`** in the workflow . |
 
 ---
 
